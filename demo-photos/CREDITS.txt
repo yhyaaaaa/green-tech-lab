@@ -1,0 +1,13 @@
+Demo photos for the Robot Recycler demo. All from Wikimedia Commons (resized).
+
+plastic-bottle.jpg  <-  "Plastic Water Bottle.jpg" by Kykywinks, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Plastic_Water_Bottle.jpg
+cola-and-glasses.jpg  <-  "Fentimans Cherry Cola bottle and drinking glasses.jpg" by Wiki.cullin, CC0. https://commons.wikimedia.org/wiki/File:Fentimans_Cherry_Cola_bottle_and_drinking_glasses.jpg
+coffee-mug.jpg  <-  "Coffee mug on table.jpg" by Adam S. Keck, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Coffee_mug_on_table.jpg
+bananas.jpg  <-  "Bunch of bananas on sale.jpg" by Wilfredo Rodríguez (Wilfredor), CC0. https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg
+apple.jpg  <-  "Red Apple.jpg" by Abhijit Tembhekar, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Red_Apple.jpg
+books.jpg  <-  "Stack of multicolored books on a table.jpg" by Alexander Grey, CC0. https://commons.wikimedia.org/wiki/File:Stack_of_multicolored_books_on_a_table.jpg
+phone-in-hand.jpg  <-  "Smartphone Use.jpg" by Océanos y dados, CC0. https://commons.wikimedia.org/wiki/File:Smartphone_Use.jpg
+laptop-mouse-desk.jpg  <-  "Computer mouse laptop and phone on a desk.jpg" by Enoch Leung, CC BY-SA 2.0. https://commons.wikimedia.org/wiki/File:Computer_mouse_laptop_and_phone_on_a_desk.jpg
+messy-desk.jpg  <-  "Laptop on a neat desk (Unsplash).jpg" by Norbert Levajsics, CC0. https://commons.wikimedia.org/wiki/File:Laptop_on_a_neat_desk_(Unsplash).jpg
+tricky-bottle.jpg  <-  "Plastic bottle.jpg" by Nicole Gordine, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Plastic_bottle.jpg
+tricky-milk.jpg  <-  "Milk bottle and two doughnuts.jpg" by www.Pixel.la Free Stock Photos, CC0. https://commons.wikimedia.org/wiki/File:Milk_bottle_and_two_doughnuts.jpg
